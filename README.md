@@ -151,14 +151,6 @@ npm test
 
 Cobrem as regras de plano (limites), o `RolesGuard` e a geração de slugs. O CI roda testes e build do backend e o build (com checagem de tipos) do frontend.
 
-## Decisões e trade-offs
-
-- **Banco compartilhado com `tenantId`** em vez de um schema/banco por tenant: mais simples de operar e migrar, e escala bem para muitos tenants pequenos. Em troca, o isolamento depende de a aplicação sempre filtrar por tenant (por isso a regra está centralizada nos services).
-- **Token JWT de 1 dia em `localStorage`**: simples para o escopo, mas exposto a XSS. Em produção eu usaria cookie `httpOnly` + `SameSite` e refresh token.
-- **Limite de plano com `count` + `create`**: não é atômico; sob concorrência alta o limite pode ser excedido em 1–2 registros. Para limite estrito, usaria transação `Serializable` ou um contador com lock.
-- **Convite de membros sem e-mail**: quem convida define a senha inicial. Em produção seria um link de convite com token de uso único.
-- **O Stripe é a fonte da verdade do plano**: a aplicação nunca confia no redirecionamento do navegador (`?status=success`), só no webhook assinado.
-
 ## Próximos passos
 
 - Row Level Security no PostgreSQL como segunda camada de isolamento
