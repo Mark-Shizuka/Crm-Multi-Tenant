@@ -63,7 +63,7 @@ Ler o usuário do banco a cada requisição custa uma query, mas faz com que rem
 Pré-requisitos: Docker e Docker Compose.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/crm-saas.git
+git clone https://github.com/Mark-Shizuka/Crm-Multi-Tenant.git
 cd crm-saas
 docker compose up --build
 ```
