@@ -167,6 +167,4 @@ Cobrem as regras de plano (limites), o `RolesGuard` e a geração de slugs. O CI
 - Auditoria (quem alterou o quê) e exportação de dados em CSV
 - Observabilidade: logs estruturados e métricas
 
-## Stack
 
-Next.js 14 · React 18 · TypeScript · NestJS 10 · Prisma · PostgreSQL 16 · Stripe · Docker · GitHub Actions
