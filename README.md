@@ -26,7 +26,7 @@ Aplicação SaaS onde **várias empresas (tenants)** usam o mesmo sistema para g
 
 ```
 ┌──────────────┐   JWT    ┌────────────────────────────┐        ┌────────────┐
-│  Next.js 14  │ ───────▶ │  NestJS API                │ ─────▶ │ PostgreSQL │
+│  Next.js 14  │ ───────▶ │  NestJS API                │ ─────▶│ PostgreSQL │
 │  (App Router)│          │  Guards: JWT → Roles       │ Prisma │            │
 └──────────────┘          │  Módulos: auth, team,      │        └────────────┘
                           │  customers, billing        │
@@ -53,9 +53,9 @@ Ler o usuário do banco a cada requisição custa uma query, mas faz com que rem
 | Ver / criar / editar clientes | ✅ | ✅ | ✅ |
 | Remover clientes | ✅ | ✅ | ❌ |
 | Ver equipe | ✅ | ✅ | ✅ |
-| Adicionar membros | ✅ | ✅ (só MEMBER) | ❌ |
+| Adicionar membros | ✅ | ✅ | ❌ |
 | Criar admins / alterar papéis | ✅ | ❌ | ❌ |
-| Remover membros | ✅ | ✅ (só MEMBER) | ❌ |
+| Remover membros | ✅ | ✅ | ❌ |
 | Upgrade / gerenciar assinatura | ✅ | ❌ | ❌ |
 
 ## Rodando com Docker (recomendado)
