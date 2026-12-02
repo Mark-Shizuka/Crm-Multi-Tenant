@@ -1,6 +1,6 @@
 # CRM SaaS — gestão de clientes multi-tenant
 
-[![CI](https://github.com/Mark-Shizuka/crm-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/Mark-Shizuka/crm-saas/actions/workflows/ci.yml)
+[![CI](https://github.com/Mark-Shizuka/Crm-Multi-Tenant/actions/workflows/ci.yml/badge.svg)](https://github.com/Mark-Shizuka/Crm-Multi-Tenant/actions/workflows/ci.yml)
 
 Aplicação SaaS onde **várias empresas (tenants)** usam o mesmo sistema para gerenciar seus clientes, com **dados totalmente isolados** entre elas, **permissões por perfil**, **limites por plano** e **assinatura paga via Stripe** (modo teste).
 
