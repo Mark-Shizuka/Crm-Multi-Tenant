@@ -1,4 +1,4 @@
-# CRM SaaS — gestão de clientes multi-tenant
+# CRM SaaS — Gestão de clientes Multi-Tenant
 
 [![CI](https://github.com/Mark-Shizuka/Crm-Multi-Tenant/actions/workflows/ci.yml/badge.svg)](https://github.com/Mark-Shizuka/Crm-Multi-Tenant/actions/workflows/ci.yml)
 
