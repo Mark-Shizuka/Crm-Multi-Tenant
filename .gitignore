@@ -1,0 +1,17 @@
+# dependências e builds
+node_modules/
+dist/
+.next/
+coverage/
+*.tsbuildinfo
+
+# segredos (os arquivos .env.example continuam versionados)
+.env
+.env.local
+.env.*.local
+
+# sistema / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
